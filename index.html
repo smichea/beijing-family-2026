@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101817"><title>Beijing in winter · A family film</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><style>
-:root{color-scheme:dark;--ink:#f8f2e6;--gold:#e6b875;--muted:#b7b4ad;--bg:#101817}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;overflow-x:hidden}a{color:var(--gold);text-underline-offset:5px}button{font:inherit;color:inherit;cursor:pointer;border:0;background:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.04}h1{font-size:clamp(4rem,13vw,13rem);letter-spacing:-.075em}h2{font-size:clamp(3rem,8vw,8rem);letter-spacing:-.055em}h3{font-size:clamp(2rem,4.5vw,4.5rem);letter-spacing:-.045em}.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}.lede{font-size:clamp(1.1rem,2vw,1.65rem);max-width:36em;line-height:1.55;color:#e5e1d7}.scene{position:relative;isolation:isolate;min-height:90svh;display:flex;align-items:center;padding:clamp(32px,8vw,120px);overflow:hidden}.scene .inside{width:min(1200px,100%);margin:auto;position:relative;z-index:2}.cinema{min-height:100svh;align-items:flex-end;background:#182320}.cinema .inside{padding-bottom:5vh}.backdrop{position:absolute;inset:-5%;z-index:-2;background-size:cover;background-position:center;transform:translateY(var(--pan,0px)) scale(1.04)}.cinema:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0b1111f5 0%,#0b11115c 52%,#0b11112e 100%),linear-gradient(90deg,#0b11117a,transparent 70%)}.cover h1{max-width:10ch}.cover .lede{margin:22px 0}.cover .eyebrow{margin-bottom:24px}.scrollhint{display:inline-flex;align-items:center;gap:14px;color:white;font-size:.9rem;letter-spacing:.1em;text-decoration:none}.scrollhint span{display:inline-block;animation:bob 1.6s infinite}@keyframes bob{50%{transform:translateY(8px)}}.chapter .inside{max-width:1200px}.chapter h2{max-width:12ch;margin:16px 0 20px}.giant{position:absolute;right:4vw;top:9vh;font:clamp(9rem,30vw,34rem)/1 Georgia,serif;color:#ffffff16;pointer-events:none}.split{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(28px,7vw,110px)}.reverse .split{grid-template-columns:1.15fr 1fr}.reverse .visual{order:-1}.step .eyebrow,.meal .eyebrow{margin-bottom:16px}.step h3,.meal h3{margin-bottom:22px}.step .lede,.meal .lede{color:#d9d5ca}.photo{position:relative;min-height:clamp(300px,60vh,700px);overflow:hidden;background:#253734;display:grid;place-items:center}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.fallback{font-size:7rem;opacity:.45}.credit{position:absolute;bottom:8px;right:10px;font-size:.65rem;background:#101817a8;padding:2px 6px;color:#fff}.step .photo{transform:rotate(-1deg)}.reverse .photo{transform:rotate(1deg)}.typevisual{display:grid;place-items:center;min-height:35vh;text-align:center;position:relative}.typevisual strong{font:clamp(4rem,13vw,12rem)/1 Georgia,serif;color:#e6b87577}.typevisual small{position:absolute;bottom:0;color:var(--muted);letter-spacing:.15em}.step{background:radial-gradient(ellipse at 90% 50%,#263a35 0%,#101817 68%)}.step:nth-of-type(even){background:radial-gradient(ellipse at 10% 50%,#3b2925 0%,#101817 68%)}.meal{background:#2a1e19}.meal .dish{display:flex;justify-content:space-between;gap:15px;padding:.55em 0;font-size:clamp(1rem,2vw,1.3rem)}.dish span:last-child{color:var(--gold);text-align:right}.meal .note,.note{color:var(--muted);font-size:.85rem;margin:16px 0}.meal .photo{min-height:52vh}.mapscene{background:#152522}.mapscene h3{margin:12px 0 20px}.mapbox{max-width:780px;margin:auto;overflow:hidden}.mapbox svg{display:block;width:100%;height:auto}.mapbuttons{display:flex;justify-content:center;gap:12px;margin:10px 0}.mapbuttons button{padding:8px 14px;background:#283e39}.maplegend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.85rem;margin:12px 0}.maplegend a{color:var(--ink);text-decoration:none}.num{color:var(--gold);margin-right:5px}.mapnote{font-size:.75rem;color:var(--muted)}.route{stroke-dasharray:8 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.routewalk{animation:none;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s ease}.seen .routewalk{stroke-dashoffset:0}.schedule{background:#111c1b;min-height:65svh}.schedule h3{margin:14px 0 22px}.schedule ul{padding:0;list-style:none;margin:0;columns:2;column-gap:5vw}.schedule li{display:flex;gap:18px;break-inside:avoid;margin:0 0 12px;align-items:baseline}.schedule time{color:var(--gold);font-weight:700;white-space:nowrap;font-size:.83rem}.schedule li span{color:#dedbd1}.controls{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(12px,3vw,42px);background:linear-gradient(#0a1111dc,#0a111100);pointer-events:none}.controls>*{pointer-events:auto}.controls a{text-decoration:none;color:#fff;font-size:.8rem;letter-spacing:.14em;font-weight:700}.controls button{background:#101817e0;padding:8px 12px;font-size:.82rem}.progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:30;width:100%;transform-origin:left;transform:scaleX(0)}.days{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:21;display:flex;gap:2px;background:#101817e8;padding:6px 10px;backdrop-filter:blur(15px)}.days a{color:#dad8d0;padding:8px 12px;text-decoration:none;font-size:.8rem;white-space:nowrap}.days a.active{color:var(--gold);background:#ffffff12}.days a:hover{color:white}
+:root{color-scheme:dark;--ink:#f8f2e6;--gold:#e6b875;--muted:#b7b4ad;--bg:#101817}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;overflow-x:hidden}a{color:var(--gold);text-underline-offset:5px}button{font:inherit;color:inherit;cursor:pointer;border:0;background:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.04}h1{font-size:clamp(4rem,13vw,13rem);letter-spacing:-.075em}h2{font-size:clamp(3rem,8vw,8rem);letter-spacing:-.055em}h3{font-size:clamp(2rem,4.5vw,4.5rem);letter-spacing:-.045em}.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}.lede{font-size:clamp(1.1rem,2vw,1.65rem);max-width:36em;line-height:1.55;color:#e5e1d7}.scene{position:relative;isolation:isolate;min-height:90svh;display:flex;align-items:center;padding:clamp(32px,8vw,120px);overflow:hidden}.scene .inside{width:min(1200px,100%);margin:auto;position:relative;z-index:2}.cinema{min-height:100svh;align-items:flex-end;background:#182320}.cinema .inside{padding-bottom:5vh}.backdrop{position:absolute;inset:-5%;z-index:-2;background-size:cover;background-position:center;transform:translateY(var(--pan,0px)) scale(1.04)}.cinema:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0b1111f5 0%,#0b11115c 52%,#0b11112e 100%),linear-gradient(90deg,#0b11117a,transparent 70%)}.cover h1{max-width:10ch}.cover .lede{margin:22px 0}.cover .eyebrow{margin-bottom:24px}.scrollhint{display:inline-flex;align-items:center;gap:14px;color:white;font-size:.9rem;letter-spacing:.1em;text-decoration:none}.scrollhint span{display:inline-block;animation:bob 1.6s infinite}@keyframes bob{50%{transform:translateY(8px)}}.chapter .inside{max-width:1200px}.chapter h2{max-width:12ch;margin:16px 0 20px}.giant{position:absolute;right:4vw;top:9vh;font:clamp(9rem,30vw,34rem)/1 Georgia,serif;color:#ffffff16;pointer-events:none}.split{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(28px,7vw,110px)}.reverse .split{grid-template-columns:1.15fr 1fr}.reverse .visual{order:-1}.step .eyebrow,.meal .eyebrow{margin-bottom:16px}.step h3,.meal h3{margin-bottom:22px}.step .lede,.meal .lede{color:#d9d5ca}.photo{position:relative;min-height:clamp(300px,60vh,700px);overflow:hidden;background:#253734;display:grid;place-items:center}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.fallback{font-size:7rem;opacity:.45}.step .photo{transform:rotate(-1deg)}.reverse .photo{transform:rotate(1deg)}.typevisual{display:grid;place-items:center;min-height:35vh;text-align:center;position:relative}.typevisual strong{font:clamp(4rem,13vw,12rem)/1 Georgia,serif;color:#e6b87577}.typevisual small{position:absolute;bottom:0;color:var(--muted);letter-spacing:.15em}.step{background:radial-gradient(ellipse at 90% 50%,#263a35 0%,#101817 68%)}.step:nth-of-type(even){background:radial-gradient(ellipse at 10% 50%,#3b2925 0%,#101817 68%)}.meal{background:#2a1e19}.meal .dish{display:flex;justify-content:space-between;gap:15px;padding:.55em 0;font-size:clamp(1rem,2vw,1.3rem)}.dish span:last-child{color:var(--gold);text-align:right}.meal .note,.note{color:var(--muted);font-size:.85rem;margin:16px 0}.meal .photo{min-height:52vh}.mapscene{background:#152522}.mapscene h3{margin:12px 0 20px}.mapbox{max-width:780px;margin:auto;overflow:hidden}.mapbox svg{display:block;width:100%;height:auto}.mapbuttons{display:flex;justify-content:center;gap:12px;margin:10px 0}.mapbuttons button{padding:8px 14px;background:#283e39}.maplegend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.85rem;margin:12px 0}.maplegend a{color:var(--ink);text-decoration:none}.num{color:var(--gold);margin-right:5px}.mapnote{font-size:.75rem;color:var(--muted)}.route{stroke-dasharray:8 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.routewalk{animation:none;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s ease}.seen .routewalk{stroke-dashoffset:0}.schedule{background:#111c1b;min-height:65svh}.schedule h3{margin:14px 0 22px}.schedule ul{padding:0;list-style:none;margin:0;columns:2;column-gap:5vw}.schedule li{display:flex;gap:18px;break-inside:avoid;margin:0 0 12px;align-items:baseline}.schedule time{color:var(--gold);font-weight:700;white-space:nowrap;font-size:.83rem}.schedule li span{color:#dedbd1}.controls{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(12px,3vw,42px);background:linear-gradient(#0a1111dc,#0a111100);pointer-events:none}.controls>*{pointer-events:auto}.controls a{text-decoration:none;color:#fff;font-size:.8rem;letter-spacing:.14em;font-weight:700}.controls button{background:#101817e0;padding:8px 12px;font-size:.82rem}.progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:30;width:100%;transform-origin:left;transform:scaleX(0)}.days{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:21;display:flex;gap:2px;background:#101817e8;padding:6px 10px;backdrop-filter:blur(15px)}.days a{color:#dad8d0;padding:8px 12px;text-decoration:none;font-size:.8rem;white-space:nowrap}.days a.active{color:var(--gold);background:#ffffff12}.days a:hover{color:white}
 @media (prefers-reduced-motion:no-preference){
   .reveal.entered{animation:scene-enter 680ms cubic-bezier(.2,.75,.25,1) var(--enter-delay,0ms) backwards}
   .cinema h1,.cinema h2{--enter-delay:65ms}
@@ -28,41 +28,78 @@
 .tile-notice{position:absolute;z-index:1000;top:12px;left:48px;right:12px;background:#fffce7;color:#25352d;font-size:12px;padding:8px}
 .mapbuttons{flex-wrap:wrap}.mapbuttons button[hidden],.mapbuttons[hidden]{display:none}
 @media(max-width:740px){.live-map{height:390px}.mapbuttons button{padding:8px 10px;font-size:.8rem}}
-.photo img[hidden],.photo .credit[hidden]{display:none!important}.photo.missing{display:none}.split:has(.visual>.photo.missing){grid-template-columns:1fr}.visual:has(>.photo.missing){display:none}.credit{max-width:95%;text-align:right}.photo .fallback{display:none!important}</style></head><body><div class="progress"></div><header class="controls"><a href="#opening">BEIJING / 2026</a><button id="audio" aria-pressed="false">♫ Sound off</button></header><nav class="days" aria-label="Jump to a day"><a data-day="0" href="#day0">25 DEC</a><a data-day="1" href="#day1">26 DEC</a><a data-day="2" href="#day2">27 DEC</a><a data-day="3" href="#day3">28 DEC</a><a data-day="4" href="#day4">29 DEC</a><a data-day="5" href="#day5">30 DEC</a></nav><main id="story"></main><noscript>This interactive travel story requires JavaScript.</noscript><script src="soundtrack.js"></script><script>const L=(en,fr)=>[en,fr];let lang='en',sel=-1,zoom=1;const t=x=>Array.isArray(x)?x[lang==='en'?0:1]:x;
-const photos = {
-  wall: ["images/wall.webp", "https://news.bjd.com.cn/2026/02/27/70001848.shtml", "Beijing Daily"],
-  night: ["images/night.webp", "https://www.sohu.com/picture/429888244", "Sohu"],
-  palace: ["images/palace.webp", "https://www.pexels.com/photo/forbidden-city-in-beijing-6560967/", "Zhang Kaiyv · Pexels"],
-  robot: ["images/robot.webp", "https://www.br-cn.com/static/content/home/focus/2025-08-05/1402299463590096752.html", "BR-CN"],
-  taxi: ["images/taxi.webp", "https://www.dailyhostnews.com/pony-ai-approved-to-deploy-fully-driverless-l4-autonomous-vehicles-in-beijing", "Pony.ai / Business Wire"],
-  ski: ["images/ski.webp", "https://spanish.visitbeijing.com.cn/article/4PZyDdwQ5LF", "Visit Beijing"],
-  lesson: ["images/lesson.webp", "https://s.visitbeijing.com.cn/index.php/gallery/12546", "Visit Beijing"],
-  hutong: ["images/hutong.webp", "https://wap.bjd.com.cn/news/2023/12/13/70000488.shtml", "Beijing Daily"],
-  lake: ["images/lake.webp", "https://www.trip.com/travel-guide/attraction/beijing/houhai-park-10523549/", "Trip.com"],
-  pot: ["images/pot.webp", "https://italian.beijing.gov.cn/beijingculture/msbj/traditionalfood/202310/t20231013_3278244.html", "Beijing government"],
-  duck: ["images/duck.webp", "https://commons.wikimedia.org/wiki/File:Sliced_Peking_Duck_with_traditional_condiments.jpg", "Daifawei · CC BY-SA 4.0 · Bianyifang (dish illustration) · resized and converted to WebP"],
-  dumpling: ["images/dumpling.webp", "https://guide.michelin.com/sg/en/beijing-municipality/beijing/restaurant/bao-yuan", "MICHELIN Guide"],
-  "baozi": ["images/baozi.webp", "https://commons.wikimedia.org/wiki/File:Baozi_Chengdu.JPG", "Steamed buns · dish illustration · Popo le Chien · CC0 · WebP", "Steamed buns · dish illustration"],
-  "braised-pork": ["images/braised-pork.webp", "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E7%87%92%E8%82%89_Braised_pork_in_brown_sauce.jpg", "Red-braised pork · dish illustration · FotoosVanRobin Photostream · CC BY 2.0 · WebP", "Red-braised pork · dish illustration"],
-  "cable-car": ["images/cable-car.webp", "https://commons.wikimedia.org/wiki/File:Mutianyu_Cable_Car_(20190915122641).jpg", "Cable car at Mutianyu · N509FZ · CC BY-SA 4.0 · WebP", "Cable car at Mutianyu"],
-  "capital-airport": ["images/capital-airport.webp", "https://commons.wikimedia.org/wiki/File:Beijing_Capital_International_Airport_Terminal_3_International_Arrival_20240604.jpg", "Arrivals at Beijing Capital Airport · 颐园居 · CC BY-SA 4.0 · WebP", "Arrivals at Beijing Capital Airport"],
-  "daxing": ["images/daxing.webp", "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%85%B4%E6%9C%BA%E5%9C%BA%E8%88%AA%E7%AB%99%E6%A5%BC,_2023-02-20_(1).jpg", "Beijing Daxing Airport terminal · Siyuwj · CC BY 4.0 · WebP", "Beijing Daxing Airport terminal"],
-  "icehouse": ["images/icehouse.webp", "https://commons.wikimedia.org/wiki/File:Interior_of_Bingjiao_Food_%26_Tea_%26_Cafe_(20220318103328).jpg", "Inside the Imperial Icehouse café · N509FZ · CC BY-SA 4.0 · WebP", "Inside the Imperial Icehouse café"],
-  "jingshan": ["images/jingshan.webp", "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg", "The Forbidden City seen from Jingshan · Pixelflake · CC BY-SA 3.0 · WebP", "The Forbidden City seen from Jingshan"],
-  "lotus-soup": ["images/lotus-soup.webp", "https://commons.wikimedia.org/wiki/File:Lotus_Root_Soup.jpg", "Lotus root and pork soup · dish illustration · Zheng Zhou · CC BY-SA 4.0 · WebP", "Lotus root and pork soup · dish illustration"],
-  "mapo-tofu": ["images/mapo-tofu.webp", "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg", "Mapo tofu · dish illustration · ZhengZhou · CC BY-SA 4.0 · WebP", "Mapo tofu · dish illustration"],
-  "meatballs": ["images/meatballs.webp", "https://commons.wikimedia.org/wiki/File:Lions_head_meatballs_in_brown_sauce.jpg", "Lion’s head meatballs · dish illustration · Jpatokal · CC BY-SA 4.0 · WebP", "Lion’s head meatballs · dish illustration"],
-  "noodle-soup": ["images/noodle-soup.webp", "https://commons.wikimedia.org/wiki/File:Lanzhou_La_Mian.jpg", "Hot noodle soup · dish illustration · MDRX · CC BY-SA 4.0 · WebP", "Hot noodle soup · dish illustration"],
-  "tea-shop": ["images/tea-shop.webp", "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%90%B4%E8%A3%95%E6%B3%B0.JPG", "Wuyutai tea shop on Wangfujing · Sgsg · CC BY-SA 4.0 · WebP", "Wuyutai tea shop on Wangfujing"],
-  "temple": ["images/temple.webp", "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg", "Hall of Prayer for Good Harvests · Shujianyang · CC BY-SA 4.0 · WebP", "Hall of Prayer for Good Harvests"],
-  "tiananmen": ["images/tiananmen.webp", "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_(54137047250).jpg", "Tiananmen Square · xiquinhosilva · CC BY 2.0 · WebP", "Tiananmen Square"],
-  "zhajiangmian": ["images/zhajiangmian.webp", "https://commons.wikimedia.org/wiki/File:Billyzhajiang1.jpg", "Zhajiangmian noodles · dish illustration · Archon6812 · CC BY-SA 3.0 · WebP", "Zhajiangmian noodles · dish illustration"]
+.photo img[hidden]{display:none!important}.photo.missing{display:none}.split:has(.visual>.photo.missing){grid-template-columns:1fr}.visual:has(>.photo.missing){display:none}.photo .fallback{display:none!important}
+/* Alternating shutters uncover the same photograph from opposite edges. */
+@media (prefers-reduced-motion:no-preference){
+  .visual.entered:has(.photo){animation:none}
+  .photo-reveal{--stripe-axis:90deg;--exit-x:0%;--exit-y:101%;--shutter:#192423}
+  .reverse .photo-reveal{--exit-y:-101%}
+  .meal .photo-reveal{--stripe-axis:0deg;--exit-x:101%;--exit-y:0%;--shutter:#2b201a}
+  .photo-reveal::before,.photo-reveal::after{
+    content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:repeating-linear-gradient(var(--stripe-axis),var(--shutter) 0 16.67%,transparent 16.67% 33.333%);
+    animation:shutter-out 760ms cubic-bezier(.35,.02,.18,1) backwards;
+  }
+  .photo-reveal::after{
+    background:repeating-linear-gradient(var(--stripe-axis),transparent 0 16.65%,var(--shutter) 16.65% 33.333%);
+    animation-name:shutter-back;animation-delay:65ms;
+  }
+  .photo-reveal::before,.photo-reveal::after{transform:translate(var(--exit-x),var(--exit-y))}
+  @keyframes shutter-out{from{transform:none}to{transform:translate(var(--exit-x),var(--exit-y))}}
+  @keyframes shutter-back{from{transform:none}to{transform:translate(calc(-1 * var(--exit-x)),calc(-1 * var(--exit-y)))}}
+  .photo-reveal img{animation:photo-settle 1100ms cubic-bezier(.2,.7,.2,1)}
+  @keyframes photo-settle{from{transform:scale(1.055)}to{transform:scale(1)}}
+}
+.snowfall{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.snowfall::before,.snowfall::after{
+  content:"";position:absolute;inset:-184px -96px 0;opacity:.65;
+  background-image:radial-gradient(circle at 15px 18px,#fff 1.1px,transparent 2px),
+    radial-gradient(circle at 48px 127px,#fff 1px,transparent 1.7px),
+    radial-gradient(circle at 85px 62px,#fff 1.4px,transparent 2.1px);
+  background-size:96px 184px;
+}
+.snowfall::after{opacity:.42;background-size:83px 141px;filter:blur(.5px)}
+.cover .snowfall{opacity:.55}
+@media (prefers-reduced-motion:no-preference){
+  .snow-visible::before{animation:snow-drift 4.8s linear infinite}
+  .snow-visible::after{animation:snow-near 3.2s linear infinite}
+  @keyframes snow-drift{to{transform:translate(96px,184px)}}
+  @keyframes snow-near{to{transform:translate(83px,141px)}}
+}
+</style></head><body><div class="progress"></div><header class="controls"><a href="#opening">BEIJING / 2026</a><button id="audio" aria-pressed="false">♫ Sound off</button></header><nav class="days" aria-label="Jump to a day"><a data-day="0" href="#day0">25 DEC</a><a data-day="1" href="#day1">26 DEC</a><a data-day="2" href="#day2">27 DEC</a><a data-day="3" href="#day3">28 DEC</a><a data-day="4" href="#day4">29 DEC</a><a data-day="5" href="#day5">30 DEC</a></nav><main id="story"></main><noscript>This interactive travel story requires JavaScript.</noscript><script src="soundtrack.js"></script><script>const L=(en,fr)=>[en,fr];let lang='en',sel=-1,zoom=1;const t=x=>Array.isArray(x)?x[lang==='en'?0:1]:x;
+const photoDescriptions = {
+  "wall": "Winter on the Great Wall",
+  "night": "Wangfujing at night",
+  "palace": "The Forbidden City in Beijing",
+  "robot": "Humanoid robots on display",
+  "taxi": "Pony.ai robotaxi",
+  "ski": "Ski slopes at Nanshan",
+  "lesson": "Skiers at Nanshan",
+  "hutong": "Beijing hutong in winter",
+  "lake": "Houhai lake in Beijing",
+  "pot": "Traditional Beijing hotpot",
+  "duck": "Sliced Peking duck with pancakes and condiments",
+  "dumpling": "Handmade dumplings",
+  "baozi": "Steamed buns",
+  "braised-pork": "Red-braised pork",
+  "cable-car": "Cable car at Mutianyu",
+  "capital-airport": "Arrivals at Beijing Capital Airport",
+  "daxing": "Beijing Daxing Airport terminal",
+  "icehouse": "Inside the Imperial Icehouse café",
+  "jingshan": "The Forbidden City seen from Jingshan",
+  "lotus-soup": "Lotus root and pork soup",
+  "mapo-tofu": "Mapo tofu",
+  "meatballs": "Lion’s head meatballs",
+  "noodle-soup": "Hot noodle soup",
+  "tea-shop": "Wuyutai tea shop on Wangfujing",
+  "temple": "Hall of Prayer for Good Harvests",
+  "tiananmen": "Tiananmen Square",
+  "zhajiangmian": "Zhajiangmian noodles"
 };
 function imageFailed(img) {
   const box = img.closest('.photo');
   box.classList.add('missing');
   img.hidden = true;
-  box.querySelector('.credit').hidden = true;
 }
 
 // WGS84 approximate markers; restaurant positions are neighborhood-level, not surveyed.
@@ -79,7 +116,14 @@ const days=[
 ];
 function banquet(){return '<section class="scene meal" data-score="table" id="banquet"><div class="inside split"><div class="reveal"><div class="eyebrow">30 December · the gourmet shopping trail</div><h3>Bring the feast home.</h3><p class="lede">A Chinese-style New Year’s Eve dinner in Manila, inspired by our journey.</p><p style="margin:20px 0"><a href="'+esc(loc('pastry'))+'" target="_blank" rel="noopener">11:00 · Daoxiangcun No. 0 ↗</a> — traditional Beijing pastries.</p><p><a href="'+esc(loc('foodhall'))+'" target="_blank" rel="noopener">13:00 · Wangfujing Department Store ↗</a> — packaged gourmet specialties, dried mushrooms, hotpot bases, black vinegar, Sichuan pepper, doubanjiang and sweets.</p><p style="margin:20px 0"><a href="'+esc(loc('tea'))+'" target="_blank" rel="noopener">Wuyutai tea shop ↗</a> — jasmine tea, oolong and pu-erh.</p><p class="note">Shopping budget for the banquet: approximately ¥1,450–3,050, depending on quantities and products. Store stock, opening hours and map pins should be checked. Choose shelf-stable products permitted for import; buy fresh meat and vegetables in Manila.</p></div><div class="visual reveal">'+pic('pot')+'</div></div></section><section class="scene meal reverse" data-score="table"><div class="inside split"><div class="reveal"><div class="eyebrow">31 December · New Year’s Eve in Manila</div><h3>One last Chinese feast.</h3><p class="lede">A banquet to share with the whole family.</p><div style="margin-top:24px">'+[['Appetizers','Spiced nuts, pickled vegetables and century eggs'],['To share','Jiaozi dumplings and Chinese-style cold cuts'],['The Beijing classic','Peking duck with pancakes, cucumber and sweet bean sauce'],['From the south','Rice with mushrooms and Chinese-style cured ham'],['Main event','Two hotpots: mild broth and spicy Sichuan broth'],['Sweet ending','Black sesame tangyuan and Beijing pastries'],['At the table','Shaoxing wine for adults; jasmine tea, oolong or pu-erh']].map(d=>'<div class="dish"><span>'+esc(d[0])+'</span><span>'+esc(d[1])+'</span></div>').join('')+'</div><p class="note">Suggested menu, not a confirmed purchase list. Duck, cured meat, eggs and other perishable or restricted ingredients can be sourced locally in Manila; never rely on vacuum packaging alone to keep food safe during the overnight journey.</p></div><div class="visual reveal">'+pic('dumpling')+'</div></div></section>'}
 const tr=(a,b)=>lang==='en'?a:b;const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const loc=k=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(P[k][3]);
-function pic(k,cls=''){if(!k||!photos[k])return '';const p=photos[k];return `<div class="photo ${cls}"><img src="${esc(p[0])}" data-photo="${esc(k)}" alt="${esc(p[3] || (k==='duck'?'Sliced Peking duck with pancakes and condiments':k))}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="imageFailed(this)"><a class="credit" target="_blank" rel="noopener" href="${esc(p[1])}">${esc(p[2])}</a></div>`}
+function snowLayer() {
+  return '<span class="snowfall" aria-hidden="true"></span>';
+}
+function pic(key, cls = '') {
+  if (!photoDescriptions[key]) return '';
+  const snow = key === 'ski' || key === 'lesson' ? snowLayer() : '';
+  return `<div class="photo ${cls}"><img src="images/${esc(key)}.webp" data-photo="${esc(key)}" alt="${esc(photoDescriptions[key])}" loading="lazy" decoding="async" onerror="imageFailed(this)">${snow}</div>`;
+}
 function map(keys){
 const ks=[...new Set(keys)];
 return '<div class="mapbox live-map" role="region" aria-label="Interactive street map"><div class="map-loading">Loading street map…</div></div><div class="mapbuttons"><button class="map-reset">Fit itinerary</button><button class="map-city">City centre</button><button class="map-interact" aria-pressed="false">Explore map</button></div><div class="maplegend">'+ks.map((k,i)=>'<a href="'+esc(loc(k))+'" data-stop="'+esc(k)+'" target="_blank" rel="noopener"><span class="num">'+(i+1)+'</span>'+esc(t(P[k][2]))+' ↗</a>').join('')+'</div><div class="mapnote">Street map · numbered stops are approximate. Dashed lines show visit order, not actual roads. Tap a stop to see its name and open directions. <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Report map issue</a>.</div>';
@@ -147,12 +191,11 @@ const visuals = [
   ['baozi', 'hutong', 'zhajiangmian', 'tea-shop', 'daxing']
 ];
 const mealAfter=[[2],[1,3],[1,4],[2,3],[2,3],[0,2]];
-const photoBg=k=>photos[k]?' style="background-image:url(&quot;'+esc(photos[k][0])+'&quot;)"':'';
-const credit=k=>photos[k]?'<a class="credit" href="'+esc(photos[k][1])+'" target="_blank" rel="noopener">'+esc(photos[k][2])+'</a>':'';
+const photoBg = key => photoDescriptions[key] ? ' style="background-image:url(images/' + key + '.webp)"' : '';
 const eventsHTML=ev=>ev.map(e=>'<li><time>'+esc(e[0])+'</time><span>'+esc(t(e[1]))+'</span></li>').join('');
-let html='<section class="scene cinema cover" id="opening" data-score="wall"><div class="backdrop"'+photoBg('wall')+'></div><div class="inside"><div class="eyebrow reveal">25–30 DECEMBER 2026 · 北京</div><h1 class="reveal">Beijing<br>in winter.</h1><p class="lede reveal">Seven travelers. Six days. One family adventure, from imperial China to the future.</p><div class="filmstart reveal"><button class="play" id="start">Begin with sound ↓</button><a class="scrollhint" href="#day0">Explore silently <span>↓</span></a></div></div>'+credit('wall')+'</section>';
+let html='<section class="scene cinema cover" id="opening" data-score="wall"><div class="backdrop"'+photoBg('wall')+'>'+snowLayer()+'</div><div class="inside"><div class="eyebrow reveal">25–30 DECEMBER 2026 · 北京</div><h1 class="reveal">Beijing<br>in winter.</h1><p class="lede reveal">Seven travelers. Six days. One family adventure, from imperial China to the future.</p><div class="filmstart reveal"><button class="play" id="start">Begin with sound ↓</button><a class="scrollhint" href="#day0">Explore silently <span>↓</span></a></div></div></section>';
 days.forEach((d,i)=>{
-html+='<section id="day'+i+'" class="scene cinema chapter" data-day="'+i+'" data-score="'+chapterScores[i]+'"><div class="backdrop"'+photoBg(d.photo)+'></div><div class="giant">0'+(i+1)+'</div><div class="inside"><div class="eyebrow reveal">Chapter 0'+(i+1)+' / 06 · '+esc(t(d.dow))+' '+d.date+' December</div><h2 class="reveal">'+esc(t(d.title))+'</h2><p class="lede reveal">'+esc(t(d.desc))+'</p></div>'+credit(d.photo)+'</section>';
+html+='<section id="day'+i+'" class="scene cinema chapter" data-day="'+i+'" data-score="'+chapterScores[i]+'"><div class="backdrop"'+photoBg(d.photo)+'>'+(d.photo==='ski'?snowLayer():'')+'</div><div class="giant">0'+(i+1)+'</div><div class="inside"><div class="eyebrow reveal">Chapter 0'+(i+1)+' / 06 · '+esc(t(d.dow))+' '+d.date+' December</div><h2 class="reveal">'+esc(t(d.title))+'</h2><p class="lede reveal">'+esc(t(d.desc))+'</p></div></section>';
 groups[i].forEach((g,j)=>{
 const ev=g.map(n=>d.events[n]);const picKey=visuals[i][j];html+='<section class="scene step '+(j%2?'reverse':'')+'" data-day="'+i+'" data-score="'+activityScores[i][j]+'"><div class="inside split"><div class="reveal"><div class="eyebrow">'+esc(ev[0][0])+' · '+d.date+' DEC</div><h3>'+esc(captions[i][j])+'</h3><div class="lede">'+ev.map((e,k)=>'<p style="margin:0 0 12px"><small style="color:var(--gold);font-size:.72em">'+(k?esc(e[0])+' · ':'')+'</small>'+esc(t(e[1]))+'</p>').join('')+'</div></div><div class="visual reveal">'+pic(picKey)+'</div></div></section>';
 d.food.forEach((f,k)=>{if(mealAfter[i][k]!==j)return;html+='<section class="scene meal '+(j%2?'':'reverse')+'" data-day="'+i+'" data-score="table"><div class="inside split"><div class="reveal"><div class="eyebrow">At the table · '+esc(t(f.cuisine))+'</div><h3>'+esc(f.name)+'</h3><p class="lede">'+esc(f.zh)+'</p><p class="note">'+(f.verified?'Documented specialties + suggested dishes':'Suggested dishes · actual menu not verified')+'</p>'+f.dishes.map(v=>'<div class="dish"><span>'+esc(t(v[0]))+'</span><span>'+esc(v[1])+'</span></div>').join('')+'<p class="note">'+esc(t(f.note))+'</p>'+(f.source?'<a href="'+esc(f.source)+'" target="_blank" rel="noopener">Restaurant / reference ↗</a>':'')+'</div><div class="visual reveal">'+pic(f.photo)+'</div></div></section>'});
@@ -161,7 +204,7 @@ html+='<section class="scene mapscene" data-day="'+i+'" data-score="reading"><di
 html+='<section class="scene schedule" data-day="'+i+'" data-score="reading"><div class="inside reveal"><div class="eyebrow">'+d.date+' December · practical details</div><h3>The day at a glance.</h3><ul>'+eventsHTML(d.events)+'</ul><p class="note">Estimated meals for seven: '+esc(d.budget)+' · Saturday hotel buffet excluded. All timings and menus are subject to confirmation.</p></div></section>';
 });
 html+=banquet();
-html+='<section class="scene end" id="end" data-score="farewell"><div class="inside reveal"><div class="eyebrow">The end · or the beginning?</div><h2>See you in Beijing.</h2><p class="lede">Empark Prime Hotel Wangfujing · five nights · 25–30 December.</p><p>25 DEC · Manila 05:20 → Capital 14:30 · VN646 / VN512</p><p>30 DEC · Daxing 21:20 → Manila 09:35 on 31 Dec · HO1254 / HO1551 · overnight connection, details to reconfirm.</p><p>Hotel quote €1,767 for seven without breakfast; Saturday buffet separately. Private minivan quotes and activities pending.</p><details><summary>Before we go · checklist</summary>'+['Hotel and seven beds','Minivan package and Sunday transport','Forbidden City and Tiananmen tickets','Robot Mall reservation and robotaxi eligibility','Restaurant tables for seven','Village lunch','Ski passes, clothing, helmets and lessons','E-tickets and baggage allowance'].map((v,i)=>'<label><input type="checkbox" data-check="'+i+'">'+esc(v)+'</label>').join('')+'</details><p class="note">Illustrative photo links and tasting suggestions; restaurant menus, road times and access are not guaranteed. Photos credited on each scene. Original synthesized soundtrack, optional. No bookings or payments are made on this page.</p><div class="links"><a href="https://ticket.dpm.org.cn/" target="_blank" rel="noopener">Forbidden City tickets ↗</a><a href="https://guide.michelin.com/ph/en/beijing-municipality/beijing/restaurants" target="_blank" rel="noopener">Michelin Beijing ↗</a><a href="https://brickyardmutianyu.com/dining.php/" target="_blank" rel="noopener">Brickyard ↗</a><a href="#opening">Replay from the beginning ↑</a></div></div></section>';
+html+='<section class="scene end" id="end" data-score="farewell"><div class="inside reveal"><div class="eyebrow">The end · or the beginning?</div><h2>See you in Beijing.</h2><p class="lede">Empark Prime Hotel Wangfujing · five nights · 25–30 December.</p><p>25 DEC · Manila 05:20 → Capital 14:30 · VN646 / VN512</p><p>30 DEC · Daxing 21:20 → Manila 09:35 on 31 Dec · HO1254 / HO1551 · overnight connection, details to reconfirm.</p><p>Hotel quote €1,767 for seven without breakfast; Saturday buffet separately. Private minivan quotes and activities pending.</p><details><summary>Before we go · checklist</summary>'+['Hotel and seven beds','Minivan package and Sunday transport','Forbidden City and Tiananmen tickets','Robot Mall reservation and robotaxi eligibility','Restaurant tables for seven','Village lunch','Ski passes, clothing, helmets and lessons','E-tickets and baggage allowance'].map((v,i)=>'<label><input type="checkbox" data-check="'+i+'">'+esc(v)+'</label>').join('')+'</details><p class="note">Illustrative photos and tasting suggestions; restaurant menus, road times and access are not guaranteed. Original synthesized soundtrack, optional. No bookings or payments are made on this page.</p><div class="links"><a href="https://ticket.dpm.org.cn/" target="_blank" rel="noopener">Forbidden City tickets ↗</a><a href="https://guide.michelin.com/ph/en/beijing-municipality/beijing/restaurants" target="_blank" rel="noopener">Michelin Beijing ↗</a><a href="https://brickyardmutianyu.com/dining.php/" target="_blank" rel="noopener">Brickyard ↗</a><a href="#opening">Replay from the beginning ↑</a></div></div></section>';
 root.innerHTML=html;
 setupLiveMaps(motion);
 document.querySelectorAll('[data-check]').forEach(c=>{try{c.checked=localStorage.getItem('beijing-film-'+c.dataset.check)==='1'}catch{}c.onchange=()=>{try{localStorage.setItem('beijing-film-'+c.dataset.check,c.checked?'1':'0')}catch{}}});
@@ -172,10 +215,23 @@ const dayLinks = [...document.querySelectorAll('.days a')];
 const backdrops = [...document.querySelectorAll('.backdrop')];
 const visibleBackdrops = new Set();
 if ('IntersectionObserver' in window) {
+  const snowObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) entry.target.classList.toggle('snow-visible', entry.isIntersecting);
+  });
+  document.querySelectorAll('.snowfall').forEach(layer => snowObserver.observe(layer));
   const entrances = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      if (!motion.matches) entry.target.classList.add('entered');
+      if (!motion.matches) {
+        entry.target.classList.add('entered');
+        const photo = entry.target.querySelector('.photo');
+        if (photo) {
+          const img = photo.querySelector('img');
+          const reveal = () => photo.classList.add('photo-reveal');
+          if (img.complete && img.naturalWidth) reveal();
+          else img.addEventListener('load', reveal, {once:true});
+        }
+      }
       entrances.unobserve(entry.target);
     }
   });
